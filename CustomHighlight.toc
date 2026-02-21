@@ -1,0 +1,5 @@
+## Interface: 20400
+## Title: CustomHighlight
+## Notes: Prints your class on login
+CreateFrame.lua
+DisplayClassOnLogIn.lua
